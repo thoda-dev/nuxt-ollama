@@ -1,6 +1,18 @@
 # Changelog
 
 
+## v1.3.6
+
+[compare changes](https://github.com/thoda-dev/nuxt-ollama/compare/v1.3.5...v1.3.6)
+
+### 🤖 CI
+
+- Bump node to v26 ([dfe974a](https://github.com/thoda-dev/nuxt-ollama/commit/dfe974a))
+
+### ❤️ Contributors
+
+- Thomas ([@thoda-dev](https://github.com/thoda-dev))
+
 ## v1.3.5
 
 [compare changes](https://github.com/thoda-dev/nuxt-ollama/compare/v1.3.4...v1.3.5)
